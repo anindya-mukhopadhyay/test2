@@ -15,6 +15,7 @@ import {
   doc, 
   getDocs 
 } from 'firebase/firestore';
+import { Analytics } from '@vercel/analytics/react';
 
 function App() {
   const [user, setUser] = useState(null);
@@ -210,6 +211,8 @@ function App() {
       <footer style={{ marginTop: '4rem', textAlign: 'center', color: 'var(--text-secondary)', fontSize: '0.875rem' }}>
         <p>&copy; {new Date().getFullYear()} Student Marks Pro | Securely Powered by Firebase Auth</p>
       </footer>
+
+      <Analytics />
 
       <style>{`
         .loading-spinner {
